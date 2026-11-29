@@ -7,10 +7,11 @@ namespace TheValkyrie.TheValkyrieCode.Cards.Common;
 
 public class Shriek : TheValkyrieCard
 {
-    public Shriek() : base(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
+    public Shriek() : base(0, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
     {
         WithCalculatedDamage(0, ( card, _) => card.Owner.Creature.GetPowerAmount<OverexertionPower>());
         WithTip(typeof(OverexertionPower)); //We do want the tooltip for the Bleed mechanic though
+        WithKeyword(CardKeyword.Exhaust, UpgradeType.Remove);
     }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
@@ -20,6 +21,5 @@ public class Shriek : TheValkyrieCard
 
     protected override void OnUpgrade()
     {
-        EnergyCost.UpgradeBy(-1);
     }
 }

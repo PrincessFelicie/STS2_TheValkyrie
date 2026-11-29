@@ -10,8 +10,9 @@ public class EagleDive : TheValkyrieCard
 {
     public EagleDive() : base(3, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies)
     {
-        WithDamage(14, 3);
+        WithDamage(15, 3);
         WithTip(typeof(OverexertionPower));
+        WithVar("OverexertionThreshold", 4);
     }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
@@ -23,7 +24,7 @@ public class EagleDive : TheValkyrieCard
     {
         modifiedCost = originalCost;
         if (card != this) return false;
-        modifiedCost = originalCost - Math.Floor((decimal) Owner.Creature.GetPowerAmount<OverexertionPower>()/5); //the math.Floor & (decimal) aren't necessary, but they avoid the IDE whining about fraction loss
+        modifiedCost = originalCost - Math.Floor((decimal) Owner.Creature.GetPowerAmount<OverexertionPower>()/DynamicVars["OverexertionThreshold"].IntValue); //the math.Floor & (decimal) aren't necessary, but they avoid the IDE whining about fraction loss
         return true;
     }
 

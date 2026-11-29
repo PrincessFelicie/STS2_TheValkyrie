@@ -1,3 +1,4 @@
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -10,20 +11,15 @@ public class Birdbrain : TheValkyrieCard
 {
     public Birdbrain() : base(1, CardType.Skill, CardRarity.Common, TargetType.Self)
     {
+        WithCards(1);
         WithUpgradingCardTip<ByrdSwoop>();
     }
     
-    //protected override bool ShouldGlowRedInternal => !PileType.Hand.GetPile(Owner).Cards.Except([this]).Any();
-
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
-        //remains from a previous version, in case I want to roll it back. Exhausted another card to turn into a random card
-        /*CardSelectorPrefs prefs = new (CardSelectorPrefs.ExhaustSelectionPrompt, 1);
-        CardModel? exhaustedCard = (await CardSelectCmd.FromHand(choiceContext, Owner, prefs, null, this)).FirstOrDefault();
-        if (exhaustedCard == null) return;
-        await CardCmd.Exhaust(choiceContext, exhaustedCard);*/
-        
         if (CombatState == null) return;
+        
+        await CommonActions.Draw(this, choiceContext);
         CardModel createdCard = CombatState.CreateCard<ByrdSwoop>(Owner);
         if (IsUpgraded)
             CardCmd.Upgrade(createdCard);

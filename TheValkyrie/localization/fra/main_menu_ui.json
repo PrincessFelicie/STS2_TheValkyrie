@@ -1,0 +1,7 @@
+{
+  "VALKYRIE_METRICS_FTUE_POPUP.body": "Coucou, et merci d'avoir installé la Valkyrie!\n\nAvant que nous commencions, acceptez-vous que les résultats de vos parties soient envoyés à la créatrice du mod?",
+  "VALKYRIE_METRICS_FTUE_POPUP.header": "Valkyrie - Partage des données de jeu",
+
+  "VALKYRIE_METRICS_FTUE_RESPONSE.body": "Si vous changez d'avis, vous pouvez toujours aller {Enabled:le désactiver|l'activer} dans le menu de configuration des mods.\n\nAmusez-vous bien! - Félicie",
+  "VALKYRIE_METRICS_FTUE_RESPONSE.header": "{Enabled:Merci!|Pas de souci!}"
+}

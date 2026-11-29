@@ -63,7 +63,7 @@
   "THEVALKYRIE-DEEP_BREATH.description": "Gain {Block:diff()} [gold]Block[/gold].\nRemove up to {OverexertionRemove:diff()} [gold]Overexertion[/gold].",
 
   "THEVALKYRIE-BIRDBRAIN.title": "Birdbrain",
-  "THEVALKYRIE-BIRDBRAIN.description": "[gold]Transform[/gold] this into [gold]{IfUpgraded:show:Byrd Swoop+|Byrd Swoop}[/gold]. It keeps any [purple]Enchantment[/purple].",
+  "THEVALKYRIE-BIRDBRAIN.description": "Draw {Cards:diff()} {Cards:plural:card|cards}.\n[gold]Transform[/gold] this into [gold]{IfUpgraded:show:Byrd Swoop+|Byrd Swoop}[/gold]. It keeps any [purple]Enchantment[/purple].",
 
   "THEVALKYRIE-PREPARE_SERMON.title": "Prepare Sermon",
   "THEVALKYRIE-PREPARE_SERMON.description": "If you have no [gold]Smites[/gold] in your [gold]Hand[/gold], add {Quantity:diff()} [gold]Smites[/gold] into your hand.",
@@ -102,7 +102,7 @@
   "THEVALKYRIE-GO_FOR_THE_KILL.description": "Deal {Damage:diff()} damage.\nApply [gold]Gash[/gold] equal to unblocked damage dealt.",
 
   "THEVALKYRIE-RUSTED_DAGGER.title": "Rusted Dagger",
-  "THEVALKYRIE-RUSTED_DAGGER.description": "Deal {Damage:diff()} damage.\nOnce per fight, if the enemy has 5 or more [gold]Gash[/gold], permanently increase this card's damage by {Increase:diff()}.",
+  "THEVALKYRIE-RUSTED_DAGGER.description": "Deal {Damage:diff()} damage.\nOnce per fight, if the enemy has {GashThreshold:diff()} or more [gold]Gash[/gold], permanently increase this card's damage by {Increase:diff()}.",
 
   "THEVALKYRIE-HEAVY_ARMOR.title": "Heavy Armor",
   "THEVALKYRIE-HEAVY_ARMOR.description": "Gain {ArmorPower:diff()} [gold]Armor[/gold] this turn.\n[gold]Overexert[/gold] {OverexertionPower:diff()}.",
@@ -123,7 +123,7 @@
   "THEVALKYRIE-PULL_A_MUSCLE.description": "Gain {Block:diff()} [gold]Block[/gold].\nFor the rest of this combat, [gold]Overexert[/gold] {OverexertionPower:diff()} at the start of each turn.",
 
   "THEVALKYRIE-EAGLE_DIVE.title": "Eagle Dive",
-  "THEVALKYRIE-EAGLE_DIVE.description": "Deal {Damage:diff()} damage to ALL enemies.\nCosts 1 less {energyPrefix:energyIcons(1)} for every 5 [gold]Overexertion[/gold] you have.",
+  "THEVALKYRIE-EAGLE_DIVE.description": "Deal {Damage:diff()} damage to ALL enemies.\nCosts 1 less {energyPrefix:energyIcons(1)} for every {OverexertionThreshold:diff()} [gold]Overexertion[/gold] you have.",
 
   "THEVALKYRIE-CRESCENDO_STRIKE.title": "Crescendo Strike",
   "THEVALKYRIE-CRESCENDO_STRIKE.description": "Deal {Damage:diff()} damage.\nWhenever you draw this card, [gold]Bless[/gold] it{IfUpgraded:show: twice|}.",
@@ -142,7 +142,7 @@
   "THEVALKYRIE-REINFORCE.selectionScreenPrompt": "Choose a Skill to [gold]Bless[/gold] with [purple]Aegis {Bless:diff()}[/purple].",
 
   "THEVALKYRIE-BUCKLER_FEINT.title": "Buckler Feint",
-  "THEVALKYRIE-BUCKLER_FEINT.description": "Deal {Damage:diff()} damage.\n{IfUpgraded:show:For the next {BrainStunPower:diff()} turns|This turn}, whenever you [gold]Overexert[/gold], the enemy [gold]Overexerts[/gold] for the same amount.",
+  "THEVALKYRIE-BUCKLER_FEINT.description": "Deal {Damage:diff()} damage.\nFor the next {BrainStunPower:diff()} turns, whenever you [gold]Overexert[/gold], the enemy [gold]Overexerts[/gold] for the same amount.",
 
   "THEVALKYRIE-EBB_AND_FLOW.title": "Tempo Storm",
   "THEVALKYRIE-EBB_AND_FLOW.description": "If you reach 10 or more [gold]Overexertion[/gold] during a turn, draw {Cards:diff()} {Cards:plural:card|cards} at the start of your next turn.",

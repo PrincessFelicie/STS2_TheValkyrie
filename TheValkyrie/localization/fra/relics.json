@@ -20,7 +20,7 @@
   "THEVALKYRIE-BLOODIED_TITHE.flavor": "Tous doivent payer le prix.",
 
   "THEVALKYRIE-FISHING_HOOK.title": "Hameçon",
-  "THEVALKYRIE-FISHING_HOOK.description": "Lorsque vous obtenez cette relique, [gold]Envoûtez[/gold] jusqu'à [blue]{Cards}[/blue] Attaques avec [purple]Sanglant[/purple] [blue]{SanguineAmount:diff()}[/blue].",
+  "THEVALKYRIE-FISHING_HOOK.description": "Lorsque vous obtenez cette relique, [gold]Envoûtez[/gold] jusqu'à [blue]{Cards}[/blue] Attaques avec [purple]Sanglant[/purple] [blue]{Flay:diff()}[/blue].",
   "THEVALKYRIE-FISHING_HOOK.flavor": "Cela vous rappelle des souvenirs d'algues séchées.",
 
   "THEVALKYRIE-CRUDE_IDOL.title": "Idole rudimentaire",
@@ -37,19 +37,23 @@
 
   "THEVALKYRIE-YELLOW_BYRDPIP.title": "Oizillon jaune",
   "THEVALKYRIE-YELLOW_BYRDPIP.description": "Lorsque vous obtenez cette relique, obtenez la carte [gold]Piqué d'Oizo[/gold]. Un [gold]Oizillon[/gold] vous accompagnera en combat.",
-  "THEVALKYRIE-YELLOW_BYRDPIP.flavor": "Il protège férocement ses trucs qui brillent. Vous désirez l'appeler Leslio.",
+  "THEVALKYRIE-YELLOW_BYRDPIP.flavor": "Il protège férocement ses trucs qui brillent. Vous désirez l'appeler Louzou.",
 
   "THEVALKYRIE-RED_BYRDPIP.title": "Oizillon rouge",
   "THEVALKYRIE-RED_BYRDPIP.description": "Lorsque vous obtenez cette relique, obtenez la carte [gold]Picpic[/gold]. Démarrez chaque combat avec [blue]2[/blue] de [gold]Force d'Oizo[/gold]. Un autre [gold]Oizillon[/gold] vous accompagnera en combat.",
-  "THEVALKYRIE-RED_BYRDPIP.flavor": "Il a pris le rôle de meneur de troupe. Il vous fait ressentir... Hecry.",
+  "THEVALKYRIE-RED_BYRDPIP.flavor": "Il a pris le rôle de meneur de troupe. Il a une allure de Riki.",
 
   "THEVALKYRIE-BLUE_BYRDPIP.title": "Oizillon bleu",
   "THEVALKYRIE-BLUE_BYRDPIP.description": "Au début de chaque combat, ajoutez un [gold]Instincts Anormaux Amélioré[/gold] à votre [gold]Main[/gold]. Vos cartes [gold]Instincts anormaux[/gold] coûtent 1 Énergie de moins. Un troisième [gold]Oizillon[/gold] vous accompagnera en combat.",
-  "THEVALKYRIE-BLUE_BYRDPIP.flavor": "Celui là veut de l'attention! Clairement un Dimien.",
+  "THEVALKYRIE-BLUE_BYRDPIP.flavor": "Celui là veut tenir la vedette! Clairement un Fani.",
 
   "THEVALKYRIE-ARIA_OF_WIND.title": "Aria du Vent",
   "THEVALKYRIE-ARIA_OF_WIND.description": "La première [gold]Main[/gold] que vous piochez chaque combat est [gold]Bénite[/gold].",
   "THEVALKYRIE-ARIA_OF_WIND.flavor": "Un chef d'œuvre d'importance historique. L'avoir entre vos mains vous semble presque interdit.",
 
+  "THEVALKYRIE-ROUSING_DITTY.title": "Chansonnette entrainante",
+  "THEVALKYRIE-ROUSING_DITTY.description": "Lorsque vous jouez une carte de coût [blue]0[/blue], gagnez [blue]{Block}[/blue] d'[gold]Armure[/gold].",
+  "THEVALKYRIE-ROUSING_DITTY.flavor": "C'est si accrocheur!",
+  
   "SEA_GLASS.THEVALKYRIE-THE_VALKYRIE.title": "Verre de la Harpie"
 }

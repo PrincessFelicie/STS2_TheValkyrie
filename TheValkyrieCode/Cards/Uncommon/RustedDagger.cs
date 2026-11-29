@@ -42,7 +42,7 @@ public class RustedDagger : TheValkyrieCard
     protected override bool ShouldGlowGoldInternal => 
         DynamicVars["Active"].BaseValue == 1 &&
         CombatState != null &&
-        CombatState.HittableEnemies.Any(c => c.GetPowerAmount<BleedPower>() >= 5);
+        CombatState.HittableEnemies.Any(c => c.GetPowerAmount<BleedPower>() >= DynamicVars["GashThreshold"].BaseValue);
 
     public RustedDagger() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
@@ -50,11 +50,12 @@ public class RustedDagger : TheValkyrieCard
         WithVar("Increase", 3, 1);
         WithKeyword(CardKeyword.Exhaust);
         WithVar("Active", 1);
+        WithVar("GashThreshold", 4);
     }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
-        bool conditionMet =  play.Target?.GetPowerAmount<BleedPower>() >= 5;
+        bool conditionMet = play.Target?.GetPowerAmount<BleedPower>() >= DynamicVars["GashThreshold"].BaseValue;
         
         await CommonActions.CardAttack(this, play).WithAttackerFx(sfx: "event:/sfx/enemy/enemy_attacks/gremlin_merc/gremlin_merc_attack_buff").WithHitFx("vfx/vfx_dramatic_stab").Execute(choiceContext); // BaseLib is seemingly overwriting all my sfx with the placeholder one...
         

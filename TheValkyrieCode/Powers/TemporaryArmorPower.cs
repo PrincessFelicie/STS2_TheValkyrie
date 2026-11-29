@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace TheValkyrie.TheValkyrieCode.Powers;
 
-public sealed class TemporaryArmorPower : TheValkyriePower
+public sealed class TemporaryArmorPower : TheValkyriePower //todo needs to be a ITemporaryPower
 {
     private class Data
     {

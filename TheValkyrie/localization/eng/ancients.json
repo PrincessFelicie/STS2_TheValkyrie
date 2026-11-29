@@ -160,17 +160,22 @@
   "OROBAS.talk.THEVALKYRIE-THE_VALKYRIE.2-2.ancient": "Architect help? Can make big things!! Talking with him! Okay!?",
 
   
-  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-0.ancient": "Who might be visiting me this time?",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-0.ancient": "Let me get a better look at those wings. What might you be?",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-0.ancient.sfx": "event:/sfx/npcs/tezcatara/tezcatara_inquisitive",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-0.next": "Introduce self",
-  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-1.char": "I am a... fighter. ...formerly... of the Flock.",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-1.char": "I was born of the Flock.\n[i][font_size=22]The Valkryie rubs one of her arms over where it connects to the feathers growing from it.[/font_size][/i]\nThey've... left their mark on me.",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-1.next": "Continue",
-  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-2.ancient": "Welcome in. Let me teach you how [jitter][b]family[/b][/jitter] can be your strength.",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-2.ancient": "Welcome in. Let me teach you how [jitter][b]family[/b][/jitter] can still be your strength.",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-2.ancient.sfx": "event:/sfx/npcs/tezcatara/tezcatara_greeting",
 
-  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.1-0r.ancient": "Let's take that [jitter][b]hotheadedness[/b][/jitter] of yours and give it direction.",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.1-0r.ancient": "Let's take that [jitter][b]fire[/b][/jitter] in your eyes and give it direction.",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.1-0r.ancient.sfx": "event:/sfx/npcs/tezcatara/tezcatara_laugh",
 
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.2-0.ancient": "Do you really think you will stay mad at them forever?",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.2-0.ancient.sfx": "event:/sfx/npcs/tezcatara/tezcatara_inquisitive",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.2-0.next": "Respond",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.2-1.char": "I can't forgive them. But that doesn't mean I won't help them.",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.2-1.next": "Continue",
-  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.2-2.ancient": "Good. Home is where the [jitter][b]hearth[/b][/jitter] is."
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.2-2.ancient": "Good. Home is where the [jitter][b]hearth[/b][/jitter] is.",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.2-2.ancient.sfx": "event:/sfx/npcs/tezcatara/tezcatara_laugh"
 }

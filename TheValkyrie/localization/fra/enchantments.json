@@ -8,5 +8,13 @@
 
   "THEVALKYRIE-AEGIS.title": "Égide",
   "THEVALKYRIE-AEGIS.description": "Gagnez [blue]{Amount}[/blue] de [gold]Protection[/gold] ce tour ci.",
-  "THEVALKYRIE-AEGIS.extraCardText": "Gagnez {Amount} de [gold]Protection[/gold] ce tour ci."
+  "THEVALKYRIE-AEGIS.extraCardText": "Gagnez {Amount} de [gold]Protection[/gold] ce tour ci.",
+
+  "THEVALKYRIE-RANDOM_BLESSING.title": "Bénédiction aléatoire (Preview)",
+  "THEVALKYRIE-RANDOM_BLESSING.description": "If you're reading this, something went wrong!",
+  "THEVALKYRIE-RANDOM_BLESSING.extraCardText": "+ Bénédiction aléatoire!",
+
+  "THEVALKYRIE-PERFECTED_FLAY.title": "Dévastateur",
+  "THEVALKYRIE-PERFECTED_FLAY.description": "Appliquez [blue]{Amount}[/blue] de [gold]Saignée[/gold] après chaque coup.",
+  "THEVALKYRIE-PERFECTED_FLAY.extraCardText": "Appliquez {Amount} de [gold]Saignée[/gold] après chaque coup."
 }

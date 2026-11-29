@@ -1,0 +1,12 @@
+{
+  "CANT_IMPROVE_ENCHANT": "Je ne peux pas améliorer cet envoûtement.",
+  "CAW_CAW": "[jitter]CROOOOA !![/jitter]",
+  "ALREADY_TOOK_DAMAGE_THIS_FIGHT": "J'ai déjà pris des dégâts !",
+  "ENCHANT_NO_TARGET": "Il n'y a pas de cible valide pour cet envoûtement !",
+  "CANT_ENCHANT_HAND": "Je ne peux rien envoûter...",
+  "FIGHTING_CULTIST": "Attends ! [jitter]c'est pas nécessaire... ![/jitter]",
+  "FIGHTING_CULTIST_UNSTOPPABLE": "[jitter]HORS DE MON CHEMIN, [blue]CR- CROOOOAAA !!![/blue][/jitter]",
+  "CALCIFIED_CULTIST_REPLY": "Paie la dime, sœur !",
+  "DAMP_CULTIST_REPLY": "Ton masque ! Tu dois porter ton masque !",
+  "DEVOTED_SCULPTOR_REPLY": "..."
+}

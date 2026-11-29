@@ -1,0 +1,20 @@
+{
+  "THEVALKYRIE-THE_VALKYRIE.aromaPrinciple": "Donne toi à fond, fais plus d'éfforts.",
+  "THEVALKYRIE-THE_VALKYRIE.banter.alive.endTurnPing": "[jitter]CROO[/jitter]-- Grr, reste calme...",
+  "THEVALKYRIE-THE_VALKYRIE.banter.dead.endTurnPing": "Re... ..lève... toi...",
+  "THEVALKYRIE-THE_VALKYRIE.cardsModifierDescription": "Les cartes de la Valkyrie peuvent apparaître dans les récompenses et dans la boutique.",
+  "THEVALKYRIE-THE_VALKYRIE.cardsModifierTitle": "Cartes de la Valkyrie",
+  "THEVALKYRIE-THE_VALKYRIE.description": "Une jeunette originaire de la Tour qui rêve d'un monde meilleur.\nSon armure impénétrable rencontre son imprudence.",
+  "THEVALKYRIE-THE_VALKYRIE.eventDeathPrevention": "Je peux encore me battre ! Je VAIS combattre !",
+  "THEVALKYRIE-THE_VALKYRIE.goldMonologue": "Oh, quel festin je pourrais acheter avec ça !",
+  "THEVALKYRIE-THE_VALKYRIE.possessiveAdjective": "son/sa/ses",
+  "THEVALKYRIE-THE_VALKYRIE.pronounObject": "elle",
+  "THEVALKYRIE-THE_VALKYRIE.pronounPossessive": "le sien/la sienne/les siens/les siennes",
+  "THEVALKYRIE-THE_VALKYRIE.pronounSubject": "elle",
+  "THEVALKYRIE-THE_VALKYRIE.shortTitle": "Valkyrie",
+  "THEVALKYRIE-THE_VALKYRIE.title": "La Valkyrie",
+  "THEVALKYRIE-THE_VALKYRIE.titleObject": "de la Valkyrie",
+
+  "THEVALKYRIE-THE_VALKYRIE.bestiaryQuote": "Entrée de test, faites comme si vous voyez pas !",
+  "THEVALKYRIE-THE_VALKYRIE.bestiaryKillQuote": "VOYEZ PAS J'AI DIT !"
+}
