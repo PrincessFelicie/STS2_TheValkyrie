@@ -95,7 +95,7 @@ public static class ValkyrieMetrics
         {
             Ascension = run.Ascension,
             TotalPlaytime = progress.TotalPlaytime,
-            TotalWinRate = progress.Wins / (float)progress.NumberOfRuns,
+            TotalWinRate = progress.GetTotalNumberOfWins() / (float)progress.GetTotalNumberOfRuns(),
             NumReloads = run.NumReloads,
             BuildId = ReleaseInfoManager.Instance.ReleaseInfo?.Version ?? "NON-RELEASE-VERSION",
             BuildType = PlatformUtil.GetPlatformBranch().ToName(),

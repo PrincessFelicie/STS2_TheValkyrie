@@ -9,7 +9,7 @@ public class Haemorrhage : TheValkyrieCard
 {
     public Haemorrhage() : base(2, CardType.Skill, CardRarity.Rare, TargetType.AllEnemies)
     {
-        WithPower<BleedPower>(7, 2);
+        WithPower<BleedPower>(8, 3);
         WithKeyword(CardKeyword.Exhaust);
     }
 

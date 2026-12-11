@@ -2,6 +2,7 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Models.Powers;
 using TheValkyrie.TheValkyrieCode.Powers;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Uncommon;
@@ -10,9 +11,8 @@ public class HopeInDespair : TheValkyrieCard
 {
     public HopeInDespair() : base(0, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
     {
-        WithBlock(5);
         WithVar("HopeInDespairPower", 1);
-        WithVar("OverexertionThreshold", 20, -4);
+        WithVar("OverexertionThreshold", 14, -4);
         WithTip(typeof(OverexertionPower));
     }
     
@@ -22,7 +22,6 @@ public class HopeInDespair : TheValkyrieCard
     {
         if (IsActive)
         {
-            await CommonActions.CardBlock(this, play);
             await PowerCmd.Apply<HopeInDespairPower>(choiceContext, Owner.Creature, DynamicVars["HopeInDespairPower"].IntValue, Owner.Creature, this);
         }
     }

@@ -10,14 +10,15 @@ public class PullAMuscle : TheValkyrieCard
 {
     public PullAMuscle() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
     {
-        WithBlock(17, 5);
-        WithPower<OverexertionPower>(10);
+        WithBlock(15, 4);
+        WithPower<PullAMusclePower>(5);
+        WithTip(typeof(OverexertionPower));
     }
     
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
         await CommonActions.CardBlock(this, play);
-        await PowerCmd.Apply<PullAMusclePower>(choiceContext, Owner.Creature, DynamicVars["OverexertionPower"].IntValue, Owner.Creature, this);
+        await PowerCmd.Apply<PullAMusclePower>(choiceContext, Owner.Creature, DynamicVars["PullAMusclePower"].IntValue, Owner.Creature, this);
     }
 
     protected override void OnUpgrade()

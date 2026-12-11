@@ -42,7 +42,7 @@
   "THEVALKYRIE-JOIN_THE_FRAY.description": "Deal {Damage:diff()} damage to ALL enemies.\n[gold]Overexert[/gold] {OverexertionPower:diff()}.",
 
   "THEVALKYRIE-CONFUSE.title": "Confuse",
-  "THEVALKYRIE-CONFUSE.description": "Apply {WeakPower:diff()} [gold]Weak[/gold].\n[gold]Overexert[/gold] {OverexertionPower:diff()}.",
+  "THEVALKYRIE-CONFUSE.description": "Gain {VigorPower:diff()} [gold]Vigor[/gold].\nApply {WeakPower:diff()} [gold]Weak[/gold].\n[gold]Overexert[/gold] {OverexertionPower:diff()}.",
 
   "THEVALKYRIE-QUICK_PUNCH.title": "Quick Punch",
   "THEVALKYRIE-QUICK_PUNCH.description": "Deal {Damage:diff()} damage.\n[gold]Overexert[/gold] {OverexertionPower:diff()}.",
@@ -120,7 +120,7 @@
   "THEVALKYRIE-SONG_OF_SAFETY.description": "Gain {ArmorPower:diff()} [gold]Armor[/gold] this turn.\n[gold]Overexert[/gold] {OverexertionPower:diff()}.\nAdd {Quantity:diff()} [purple]Aegis {Aegis:diff()}[/purple] [gold]Smites[/gold] into your [gold]Hand[/gold].",
 
   "THEVALKYRIE-PULL_A_MUSCLE.title": "Pull a Muscle",
-  "THEVALKYRIE-PULL_A_MUSCLE.description": "Gain {Block:diff()} [gold]Block[/gold].\nFor the rest of this combat, [gold]Overexert[/gold] {OverexertionPower:diff()} at the start of each turn.",
+  "THEVALKYRIE-PULL_A_MUSCLE.description": "Gain {Block:diff()} [gold]Block[/gold].\nFor the rest of this combat, [gold]Overexert[/gold] {PullAMusclePower:diff()} at the start of each turn.",
 
   "THEVALKYRIE-EAGLE_DIVE.title": "Eagle Dive",
   "THEVALKYRIE-EAGLE_DIVE.description": "Deal {Damage:diff()} damage to ALL enemies.\nCosts 1 less {energyPrefix:energyIcons(1)} for every {OverexertionThreshold:diff()} [gold]Overexertion[/gold] you have.",
@@ -148,13 +148,13 @@
   "THEVALKYRIE-EBB_AND_FLOW.description": "If you reach 10 or more [gold]Overexertion[/gold] during a turn, draw {Cards:diff()} {Cards:plural:card|cards} at the start of your next turn.",
 
   "THEVALKYRIE-CLOSE_QUARTERS_COMBAT.title": "Close and Personal",
-  "THEVALKYRIE-CLOSE_QUARTERS_COMBAT.description": "Whenever you [gold]Overexert[/gold], double the amount received.\nYou deal {CloseQuartersCombatPower:diff()}% more damage.",
+  "THEVALKYRIE-CLOSE_QUARTERS_COMBAT.description": "Whenever you [gold]Overexert[/gold], double the amount received.\nYou deal {CloseQuartersCombatPower:diff()}% more damage from your Attacks.",
 
   "THEVALKYRIE-SHINING_STAR.title": "Shining Star",
   "THEVALKYRIE-SHINING_STAR.description": "At the start of your turn, if you took no unblocked damage last turn, gain {ShiningStarPower:diff()} [gold]Vigor[/gold].",
 
   "THEVALKYRIE-HOPE_IN_DESPAIR.title": "Find Hope in Despair",
-  "THEVALKYRIE-HOPE_IN_DESPAIR.description": "If you have {OverexertionThreshold:diff()} or more [gold]Overexertion[/gold],\ngain {Block:diff()} [gold]Block[/gold], and your next card is played an extra time.",
+  "THEVALKYRIE-HOPE_IN_DESPAIR.description": "If you have {OverexertionThreshold:diff()} or more [gold]Overexertion[/gold],\nyour next card is played an extra time.",
 
   "THEVALKYRIE-PRESS_YOUR_ADVANTAGE.title": "Press Your Advantage",
   "THEVALKYRIE-PRESS_YOUR_ADVANTAGE.description": "Apply {WeakPower:diff()} [gold]Weak[/gold].\nGain {DisplayBlockPerCard:diff()} [gold]Block[/gold] for each other card in your [gold]Hand[/gold]{IfUpgraded:show: +3|}.{InCombat:\\n(Gain {CalculatedBlock:diff()} [gold]Block[/gold])|}",
@@ -199,7 +199,7 @@
   "THEVALKYRIE-SONG_OF_DIVINITY.title": "Song of Divinity",
   "THEVALKYRIE-SONG_OF_DIVINITY.description": "Add {Quantity:diff()} [purple]Refrain {Replay:diff()}[/purple] [gold]Smites[/gold] into your [gold]Hand[/gold].",
 
-  "THEVALKYRIE-CACOPHONY.title": "Racket",
+  "THEVALKYRIE-CACOPHONY.title": "All-Out Scream",
   "THEVALKYRIE-CACOPHONY.description": "Deal damage equal to your [gold]Overexertion[/gold] to ALL enemies, then remove all your [gold]Overexertion[/gold].{InCombat:\\n(Deals {CalculatedDamage:diff()} damage)|}",
 
   "THEVALKYRIE-HAEMORRHAGE.title": "Haemorrhage",
