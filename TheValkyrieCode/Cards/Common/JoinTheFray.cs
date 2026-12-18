@@ -10,8 +10,8 @@ public class JoinTheFray : TheValkyrieCard
 {
     public JoinTheFray() : base(1, CardType.Attack, CardRarity.Common, TargetType.AllEnemies)
     {
-        WithPower<OverexertionPower>(3);
-        WithDamage(10, 4);
+        WithPower<OverexertionPower>(4);
+        WithDamage(12, 3);
     }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)

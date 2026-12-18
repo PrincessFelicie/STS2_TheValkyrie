@@ -3,10 +3,10 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
-using TheValkyrie.TheValkyrieCode.Patches.ModCompatPatches.AncientsAwakened;
+using TheValkyrie.TheValkyrieCode.Cards.Basic;
 using TheValkyrie.TheValkyrieCode.Powers;
 
-namespace TheValkyrie.TheValkyrieCode.Cards.ModCompat.AncientsAwakened;
+namespace TheValkyrie.TheValkyrieCode.Cards.ModCompat.AncientsAwakened.Cards;
 
 public class UnchosenDefend: TheValkyrieAncientsAwakenedCard
 {
@@ -18,10 +18,7 @@ public UnchosenDefend() : base(1, CardType.Skill, CardRarity.Token, TargetType.S
 }
 
 //affects the design of the card, not the compendium tab it gets listed in. like Trash Heap cards, for a vanilla point of comparison.
-public override CardPoolModel VisualCardPool =>
-    AncientsAwakenedCardRegisterPatch.GetPerfectedPoolOrFallback(
-        base.VisualCardPool
-    );
+public override CardPoolModel VisualCardPool => AncientsAwakenedPerfectedHandler.PerfectedCardPool(Pool) ?? base.VisualCardPool;
 
 protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
 {

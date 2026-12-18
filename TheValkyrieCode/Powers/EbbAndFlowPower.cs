@@ -17,7 +17,8 @@ public sealed class EbbAndFlowPower : TheValkyriePower
     }
     
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new BoolVar("IsActive", true)
+        new BoolVar("IsActive", true),
+        new ("OverexertionThreshold", 8)
     ];
 
     protected override object InitInternalData()
@@ -51,7 +52,7 @@ public sealed class EbbAndFlowPower : TheValkyriePower
 
     private async Task CheckForActivation()
     {
-        if (Owner.GetPowerAmount<OverexertionPower>() >= 10 && DynamicVars["IsActive"].BaseValue == 1)
+        if (Owner.GetPowerAmount<OverexertionPower>() >= DynamicVars["OverexertionThreshold"].BaseValue && DynamicVars["IsActive"].BaseValue == 1)
         {
             Flash();
             DynamicVars["IsActive"].BaseValue = 0;

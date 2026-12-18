@@ -9,8 +9,8 @@ using TheValkyrie.TheValkyrieCode.Extensions;
 namespace TheValkyrie.TheValkyrieCode.Cards;
 
 [Pool(typeof(TheValkyrieCardPool))]
-public abstract class TheValkyrieCard(int cost, CardType type, CardRarity rarity, TargetType target, bool shouldShowInCardLibrary = true) :
-    ConstructedCardModel(cost, type, rarity, target, shouldShowInCardLibrary)
+public abstract class TheValkyrieCard(int cost, CardType type, CardRarity rarity, TargetType target, bool shouldShowInCardLibrary = true, bool auto = true) :
+    ConstructedCardModel(cost, type, rarity, target, shouldShowInCardLibrary, auto)
 {
     //Image size:
     //Normal art: 1000x760 (Using 500x380 should also work, it will simply be scaled.)

@@ -10,6 +10,7 @@ public class EbbAndFlow : TheValkyrieCard
     public EbbAndFlow() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
     {
         WithCards(1, 1);
+        WithVar("OverexertionThreshold", 8); //keep in sync with EbbAndFlowPower!
         WithTip(typeof(OverexertionPower));
     }
 

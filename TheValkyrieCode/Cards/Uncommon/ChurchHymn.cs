@@ -12,7 +12,7 @@ public class ChurchHymn : TheValkyrieCard
 {
     public ChurchHymn() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
     {
-        WithTip(typeof(OverexertionPower));
+        WithPower<OverexertionPower>(2); //not used in code, purely for localization text purposes. Match with ChurchHymnPower
         WithTips(c => c.IsInCombat ? [CustomHoverTipFactory.FromCombatSmiteWithEnchant(c.Owner)] : [HoverTipFactory.FromCard<Smite>()]);
     }
     

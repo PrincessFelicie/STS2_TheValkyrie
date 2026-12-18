@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using TheValkyrie.TheValkyrieCode.Cards.Token;
 using TheValkyrie.TheValkyrieCode.Utilities;
 
@@ -14,6 +15,10 @@ public sealed class ChurchHymnPower : TheValkyriePower
     private class Data
     {
     }
+    
+    protected override IEnumerable<DynamicVar> CanonicalVars => [
+        new PowerVar<OverexertionPower>(2)
+    ];
 
     protected override object InitInternalData()
     {
@@ -41,6 +46,6 @@ public sealed class ChurchHymnPower : TheValkyriePower
             return;
         Flash();
         await Smite.CreateInHand(Owner.Player, Amount, combatState);
-        await PowerCmd.Apply<OverexertionPower>(choiceContext, Owner, Amount*3, Owner, null, true);
+        await PowerCmd.Apply<OverexertionPower>(choiceContext, Owner, Amount*DynamicVars["OverexertionPower"].BaseValue, Owner, null, true);
     }
 }

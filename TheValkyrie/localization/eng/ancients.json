@@ -163,7 +163,7 @@
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-0.ancient": "Let me get a better look at those wings. What might you be?",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-0.ancient.sfx": "event:/sfx/npcs/tezcatara/tezcatara_inquisitive",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-0.next": "Introduce self",
-  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-1.char": "I was born of the Flock.\n[i][font_size=22]The Valkryie rubs one of her arms over where it connects to the feathers growing from it.[/font_size][/i]\nThey've... left their mark on me.",
+  "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-1.char": "I was born of the Flock.\n[i][font_size=22]The Valkryie idly rubs one of her arms.[/font_size][/i]\nThey've... left their mark on me.",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-1.next": "Continue",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-2.ancient": "Welcome in. Let me teach you how [jitter][b]family[/b][/jitter] can still be your strength.",
   "TEZCATARA.talk.THEVALKYRIE-THE_VALKYRIE.0-2.ancient.sfx": "event:/sfx/npcs/tezcatara/tezcatara_greeting",

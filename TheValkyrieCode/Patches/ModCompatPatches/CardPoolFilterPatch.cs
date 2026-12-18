@@ -6,7 +6,7 @@ using TheValkyrie.TheValkyrieCode.Character;
 using TheValkyrie.TheValkyrieCode.ModConfiguration;
 
 namespace TheValkyrie.TheValkyrieCode.Patches.ModCompatPatches;
-
+/*
 [HarmonyPatch]
 public class CardPoolFilterPatch
 {
@@ -30,27 +30,8 @@ public class CardPoolFilterPatch
             {
                 list.RemoveAll(c => c is TheValkyrieAncientsAwakenedCard);
             }
-            
-            //hero expansion mod. 
-            /*
-            var mysteriousFlashlightType =
-                AccessTools.TypeByName("TheHeroExpansion.TheHeroExpansionCode.Extensions.CustomMysteriousFlashlightExtension");
-            if (mysteriousFlashlightType == null)
-            {
-                list.RemoveAll(c => c is TheSorceressModHeroExpansionCard);
-            }
-            */
-        
-            //"More Neow" mod... this one is dormant, compat not priority.
-            /*
-            var deckboxType = AccessTools.TypeByName("MoreNeow.MoreNeowCode.Relics.Complex.UnfamiliarDeckbox");
-            if (deckboxType == null)
-            {
-                list.RemoveAll(c => c is TheSorceressModMoreNeowCard);
-            }
-            */
 
             __result = list;
         }
     }
-}
+}*/

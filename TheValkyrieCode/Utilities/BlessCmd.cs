@@ -26,7 +26,7 @@ public class BlessCmd
         
         if (card.Enchantment == null) //create a new enchant
         {
-            List<EnchantmentModel> validEnchantments = new List<EnchantmentModel>();
+            List<EnchantmentModel> validEnchantments = [];
             
             if (card.Type == CardType.Attack)
                 validEnchantments.Add(ModelDb.Enchantment<Sharp>());
