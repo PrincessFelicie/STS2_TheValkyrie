@@ -14,7 +14,7 @@ public class ALyricsSheet : TheValkyrieRelic
     public override RelicRarity Rarity => RelicRarity.Event;
     protected override IEnumerable<DynamicVar> CanonicalVars => [
         new CardsVar(1),
-        new DynamicVar("Bless", 1)
+        new ("Bless", 1)
     ];
     
     public override bool HasUponPickupEffect => true;
@@ -28,7 +28,7 @@ public class ALyricsSheet : TheValkyrieRelic
 
     public override async Task AfterObtained()
     {
-        CardSelectorPrefs prefs = new CardSelectorPrefs(CardSelectorPrefs.EnchantSelectionPrompt, 0, DynamicVars.Cards.IntValue)
+        CardSelectorPrefs prefs = new (CardSelectorPrefs.EnchantSelectionPrompt, 0, DynamicVars.Cards.IntValue)
         {
             Cancelable = false,
             RequireManualConfirmation = true

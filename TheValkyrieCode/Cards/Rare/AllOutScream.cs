@@ -6,9 +6,9 @@ using TheValkyrie.TheValkyrieCode.Powers;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Rare;
 
-public class Cacophony : TheValkyrieCard
+public class AllOutScream : TheValkyrieCard
 {
-    public Cacophony() : base(1, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
+    public AllOutScream() : base(1, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
     {
         WithCalculatedDamage(0, ( card, _) => card.Owner.Creature.GetPowerAmount<OverexertionPower>());
         WithKeyword(CardKeyword.Exhaust, UpgradeType.Remove);

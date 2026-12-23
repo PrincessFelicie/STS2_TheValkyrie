@@ -39,6 +39,9 @@ public sealed class RazorWingsPower : TheValkyriePower
     
     public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side, IEnumerable<Creature> participants)
     {
+        //todo check for interaction with a teammate getting an extra turn
+        //todo check for getting an extra turn....
+        //todo maybe just switch to after player turn start to save yourself the trouble...
         if (participants.Contains(Owner))
             return;
         await PowerCmd.Remove(this);

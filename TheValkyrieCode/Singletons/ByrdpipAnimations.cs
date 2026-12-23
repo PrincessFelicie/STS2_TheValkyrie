@@ -33,7 +33,7 @@ public class ByrdpipAnimations() : CustomSingletonModel(HookType.Combat)
             }
         }
 
-        if (cardPlay.Card is TerritorialInstincts)
+        if (cardPlay.Card is AbnormalInstincts)
         {
             Creature? pet = cardPlay.Player.PlayerCombatState.GetPet<BlueByrdpipPet>();
             if (pet != null)

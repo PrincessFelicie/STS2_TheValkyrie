@@ -5,18 +5,20 @@ using TheValkyrie.TheValkyrieCode.Powers;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Uncommon;
 
-public class EbbAndFlow : TheValkyrieCard
+public class TempoStorm : TheValkyrieCard
 {
-    public EbbAndFlow() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+    public TempoStorm() : base(2, CardType.Power, CardRarity.Uncommon, TargetType.Self)
     {
         WithCards(1, 1);
-        WithVar("OverexertionThreshold", 8); //keep in sync with EbbAndFlowPower!
+        WithVar("OverexertionThreshold", 8); //keep in sync with TempoStormPower!
         WithTip(typeof(OverexertionPower));
+        WithTip(CustomEnum.Bless);
     }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
-        await PowerCmd.Apply<EbbAndFlowPower>(choiceContext, Owner.Creature, DynamicVars["Cards"].IntValue, Owner.Creature, this);
+        await PowerCmd.Apply<TempoStormPower>(choiceContext, Owner.Creature, DynamicVars["Cards"].IntValue,
+            Owner.Creature, this);
     }
 
     protected override void OnUpgrade()

@@ -126,7 +126,7 @@ public class ByrdNest : TheValkyrieRelic
         CustomEnum.GetStaticHoverTip("THEVALKYRIE-HATCH_FROM_NEST"),
         HoverTipFactory.FromCard<ByrdSwoop>(),
         HoverTipFactory.FromCard<Peck>(),
-        HoverTipFactory.FromCard<TerritorialInstincts>(),
+        HoverTipFactory.FromCard<AbnormalInstincts>(),
     ];
 
     public override bool TryModifyRestSiteOptions(Player player, ICollection<RestSiteOption> options)

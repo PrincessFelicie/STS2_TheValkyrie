@@ -7,9 +7,9 @@ using TheValkyrie.TheValkyrieCode.Powers;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Uncommon;
 
-public class HopeInDespair : TheValkyrieCard
+public class FindHopeInDespair : TheValkyrieCard
 {
-    public HopeInDespair() : base(0, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
+    public FindHopeInDespair() : base(0, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
     {
         WithVar("HopeInDespairPower", 1);
         WithVar("OverexertionThreshold", 14, -4);

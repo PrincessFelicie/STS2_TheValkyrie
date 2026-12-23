@@ -6,17 +6,17 @@ using TheValkyrie.TheValkyrieCode.Powers;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Uncommon;
 
-public class CloseQuartersCombat : TheValkyrieCard
+public class CloseAndPersonal : TheValkyrieCard
 {
-    public CloseQuartersCombat() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+    public CloseAndPersonal() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
     {
-        WithVar("CloseQuartersCombatPower", 34, 16);
+        WithVar("CloseAndPersonalPower", 34, 16);
         WithTip(typeof(OverexertionPower));
     }
     
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
-        CloseQuartersCombatPower? power = await PowerCmd.Apply<CloseQuartersCombatPower>(choiceContext, Owner.Creature, DynamicVars["CloseQuartersCombatPower"].IntValue, Owner.Creature, this);
+        CloseAndPersonalPower? power = await PowerCmd.Apply<CloseAndPersonalPower>(choiceContext, Owner.Creature, DynamicVars["CloseAndPersonalPower"].IntValue, Owner.Creature, this);
         if (power == null) return;
         power.DynamicVars["OverexertMult"].BaseValue *= 2;
         power.InvokeSecondAmountChanged();

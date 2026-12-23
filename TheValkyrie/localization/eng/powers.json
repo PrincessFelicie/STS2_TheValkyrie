@@ -71,10 +71,10 @@
   "THEVALKYRIE-SECOND_WIND_POWER.description": "At the end of your turn, lose some [gold]Overexhaustion[/gold].",
   "THEVALKYRIE-SECOND_WIND_POWER.smartDescription": "At the end of your turn, lose [blue]{Amount}[/blue] [gold]Overexhaustion[/gold].",
 
-  "THEVALKYRIE-TERRITORIAL_PURPOSE_POWER.title": "Territorial Instincts",
-  "THEVALKYRIE-TERRITORIAL_PURPOSE_POWER.description": "At the start of your turn, [gold]Transform[/gold] a card in your hand into a [gold]Byrd Card[/gold], then gain 1 [gold]Byrd Strength[/gold].",
-  "THEVALKYRIE-TERRITORIAL_PURPOSE_POWER.smartDescription": "At the start of your turn, [gold]Transform[/gold] {Amount:plural:a card|[blue]{}[/blue] cards} card in your hand into a [gold]Byrd Card[/gold], then gain [blue]{Amount}[/blue] [gold]Byrd Strength[/gold].\n[blue]{PlayedUpgraded:diff()}[/blue] of them will be [gold]Upgraded[/gold].",
-  "THEVALKYRIE-TERRITORIAL_PURPOSE_POWER.selectionScreenPrompt": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [gold]Transform[/gold] into {Amount:plural:a [gold]Byrd Card[/gold]|[blue]{}[/blue] [gold]Byrd Cards[/gold]}.",
+  "THEVALKYRIE-ABNORMAL_INSTINCTS_POWER.title": "Territorial Instincts",
+  "THEVALKYRIE-ABNORMAL_INSTINCTS_POWER.description": "At the start of your turn, [gold]Transform[/gold] a card in your hand into a [gold]Byrd Card[/gold], then gain 1 [gold]Byrd Strength[/gold].",
+  "THEVALKYRIE-ABNORMAL_INSTINCTS_POWER.smartDescription": "At the start of your turn, [gold]Transform[/gold] {Amount:plural:a card|[blue]{}[/blue] cards} card in your hand into a [gold]Byrd Card[/gold], then gain [blue]{Amount}[/blue] [gold]Byrd Strength[/gold].\n[blue]{PlayedUpgraded:diff()}[/blue] of them will be [gold]Upgraded[/gold].",
+  "THEVALKYRIE-ABNORMAL_INSTINCTS_POWER.selectionScreenPrompt": "Choose {Amount:plural:a card|[blue]{}[/blue] cards} to [gold]Transform[/gold] into {Amount:plural:a [gold]Byrd Card[/gold]|[blue]{}[/blue] [gold]Byrd Cards[/gold]}.",
 
   "THEVALKYRIE-BYRD_STRENGTH_POWER.title": "Byrd Strength",
   "THEVALKYRIE-BYRD_STRENGTH_POWER.description": "Your [gold]Byrd Cards[/gold] deal additional damage.",
@@ -100,9 +100,9 @@
   "THEVALKYRIE-CRUSH_THEIR_SPIRITS_POWER.description": "At the end of your turn, deal damage to all enemies for each point of [gold]Armor[/gold] you have.",
   "THEVALKYRIE-CRUSH_THEIR_SPIRITS_POWER.smartDescription": "At the end of your turn, deal [blue]{Amount}[/blue] damage to all enemies for each point of [gold]Armor[/gold] you have.",
 
-  "THEVALKYRIE-CLOSE_QUARTERS_COMBAT_POWER.title": "Close Quarters Combat",
-  "THEVALKYRIE-CLOSE_QUARTERS_COMBAT_POWER.description": "Gain double [gold]Overexert[/gold].\nAt the start of your turn, apply [gold]Vulnerable[/gold] to enemies.",
-  "THEVALKYRIE-CLOSE_QUARTERS_COMBAT_POWER.smartDescription": "Gain [blue]{OverexertMult}[/blue] times as much [gold]Overexert[/gold].\nYou deal {Amount}% more damage.",
+  "THEVALKYRIE-CLOSE_AND_PERSONAL_POWER.title": "Close Quarters Combat",
+  "THEVALKYRIE-CLOSE_AND_PERSONAL_POWER.description": "Gain double [gold]Overexert[/gold].\nAt the start of your turn, apply [gold]Vulnerable[/gold] to enemies.",
+  "THEVALKYRIE-CLOSE_AND_PERSONAL_POWER.smartDescription": "Gain [blue]{OverexertMult}[/blue] times as much [gold]Overexert[/gold].\nYou deal {Amount}% more damage.",
 
   "THEVALKYRIE-SHINING_STAR_POWER.title": "Shining Star",
   "THEVALKYRIE-SHINING_STAR_POWER.description": "Whenever you survive a turn without taking any damage, gain [gold]Vigor[/gold].",
@@ -111,10 +111,6 @@
   "THEVALKYRIE-HOPE_IN_DESPAIR_POWER.title": "Found Hope",
   "THEVALKYRIE-HOPE_IN_DESPAIR_POWER.description": "Your next card is played an extra time.",
   "THEVALKYRIE-HOPE_IN_DESPAIR_POWER.smartDescription": "Your next card is played {Amount:plural:an extra time|[blue]{}[/blue] extra times}.",
-
-  "THEVALKYRIE-TUNE_UP_POWER.title": "Tune Up",
-  "THEVALKYRIE-TUNE_UP_POWER.description": "The next [gold]Retain card[/gold] you play costs [blue]0[/blue].",
-  "THEVALKYRIE-TUNE_UP_POWER.smartDescription": "The next [blue]{Amount}[/blue] [gold]Retain[/gold] {Amount:plural:card|cards} you play {Amount:plural:costs|cost} [blue]0[/blue].",
 
   "THEVALKYRIE-ICARUS_COMPLEX_POWER.title": "Icarus Complex",
   "THEVALKYRIE-ICARUS_COMPLEX_POWER.description": "Your [gold]Vigor[/gold] effects are increased.",
@@ -130,11 +126,19 @@
   "THEVALKYRIE-BRAIN_STUN_POWER.smartDescription": "Whenever you [gold]Overexert[/gold] {Amount:plural:this turn|for the next [blue]{}[/blue] turns}, this enemy [gold]Overexerts[/gold] for the same amount.",
   "THEVALKYRIE-BRAIN_STUN_POWER.remoteDescription": "Whenever [gold]{ApplierName}[/gold] [gold]Overexerts[/gold] {Amount:plural:this turn|for the next [blue]{}[/blue] turns}, this enemy [gold]Overexerts[/gold] for the same amount.",
 
-  "THEVALKYRIE-EBB_AND_FLOW_POWER.title": "Tempo Storm",
-  "THEVALKYRIE-EBB_AND_FLOW_POWER.description": "If you reach the threshold of [gold]Overexertion[/gold] during a turn, draw cards at the start of your next turn.",
-  "THEVALKYRIE-EBB_AND_FLOW_POWER.smartDescription": "If you reach [blue]{OverexertionThreshold:diff()}[/blue] or more [gold]Overexertion[/gold] during a turn, draw [blue]{Amount}[/blue] cards at the start of your next turn.\n{IsActive:[red]Hasn't triggered this turn.[/red]|[green]Already triggered this turn.[/green]}",
-  
+  "THEVALKYRIE-TEMPO_STORM_POWER.title": "Tempo Storm",
+  "THEVALKYRIE-TEMPO_STORM_POWER.description": "If you reach the threshold of [gold]Overexertion[/gold] during a turn, draw cards at the start of your next turn and [gold]Bless[/gold] them.",
+  "THEVALKYRIE-TEMPO_STORM_POWER.smartDescription": "If you reach [blue]{OverexertionThreshold:diff()}[/blue] or more [gold]Overexertion[/gold] during a turn, draw [blue]{Amount}[/blue] cards at the start of your next turn and [gold]Bless[/gold] them.\n{IsActive:[red]Hasn't triggered this turn.[/red]|[green]Already triggered this turn.[/green]}",
 
+  "THEVALKYRIE-DRAW_CARDS_AND_BLESS_NEXT_TURN_POWER.title": "Draw And Bless Cards Next Turn",
+  "THEVALKYRIE-DRAW_CARDS_AND_BLESS_NEXT_TURN_POWER.description": "At the start of your next turn, draw and [gold]Bless[/gold] [blue]1[/blue] additional card.",
+  "THEVALKYRIE-DRAW_CARDS_AND_BLESS_NEXT_TURN_POWER.smartDescription": "At the start of your next turn, draw and [gold]Bless[/gold] [blue]{Amount}[/blue] additional {Amount:plural:card|cards}.",
+
+  
+  "THEVALKYRIE-TUNE_UP_POWER.title": "Tune Up (deprecated)",
+  "THEVALKYRIE-TUNE_UP_POWER.description": "The next [gold]Retain card[/gold] you play costs [blue]0[/blue].",
+  "THEVALKYRIE-TUNE_UP_POWER.smartDescription": "The next [blue]{Amount}[/blue] [gold]Retain[/gold] {Amount:plural:card|cards} you play {Amount:plural:costs|cost} [blue]0[/blue].",
+  
   "THEVALKYRIE-EXSANGUINATING_FORCE_POWER.title": "Exsanguinating Force (deprecated)",
   "THEVALKYRIE-EXSANGUINATING_FORCE_POWER.description": "At the start of your turn, apply [gold]Gash[/gold] to all enemies.",
   "THEVALKYRIE-EXSANGUINATING_FORCE_POWER.smartDescription": "At the start of your turn, apply [gold]Gash[/gold] [blue]{Amount}[/blue] to all enemies."

@@ -10,9 +10,9 @@ using TheValkyrie.TheValkyrieCode.Enchantments;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Multiplayer;
 
-public class JoinTheChoir : TheValkyrieCard
+public class InspireTheChoir : TheValkyrieCard
 {
-    public JoinTheChoir() : base(1, CardType.Skill, CardRarity.Rare, TargetType.AllAllies)
+    public InspireTheChoir() : base(1, CardType.Skill, CardRarity.Rare, TargetType.AllAllies)
     {
         WithVar("Bless", 1);
         WithTip(CustomEnum.Bless);

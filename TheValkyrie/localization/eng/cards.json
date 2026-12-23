@@ -69,7 +69,7 @@
   "THEVALKYRIE-PREPARE_SERMON.description": "If you have no [gold]Smites[/gold] in your [gold]Hand[/gold], add {Quantity:diff()} [gold]Smites[/gold] into your hand.",
 
   "THEVALKYRIE-SHARPEN.title": "Sharpen",
-  "THEVALKYRIE-SHARPEN.description": "Choose an Attack in your [gold]Draw Pile[/gold] to [gold]Bless[/gold]\nwith [purple]Flay {Bless:diff()}[/purple].",
+  "THEVALKYRIE-SHARPEN.description": "Choose an Attack in your [gold]Draw Pile[/gold] to [gold]Bless[/gold] with\n[purple]Flay {Bless:diff()}[/purple].",
   "THEVALKYRIE-SHARPEN.selectionScreenPrompt": "Choose an Attack to [gold]Bless[/gold] with [purple]Flay {Bless:diff()}[/purple].",
 
   "THEVALKYRIE-RISING_PUNCH.title": "Rising Punch",
@@ -144,17 +144,17 @@
   "THEVALKYRIE-BUCKLER_FEINT.title": "Buckler Feint",
   "THEVALKYRIE-BUCKLER_FEINT.description": "Deal {Damage:diff()} damage.\nFor the next {BrainStunPower:diff()} turns, whenever you [gold]Overexert[/gold], the enemy [gold]Overexerts[/gold] for the same amount.",
 
-  "THEVALKYRIE-EBB_AND_FLOW.title": "Tempo Storm",
-  "THEVALKYRIE-EBB_AND_FLOW.description": "If you reach {OverexertionThreshold:diff()} or more [gold]Overexertion[/gold] during a turn, draw {Cards:diff()} {Cards:plural:card|cards} at the start of your next turn.",
+  "THEVALKYRIE-TEMPO_STORM.title": "Tempo Storm",
+  "THEVALKYRIE-TEMPO_STORM.description": "If you reach {OverexertionThreshold:diff()} or more [gold]Overexertion[/gold] during a turn, draw {Cards:diff()} {Cards:plural:card|cards} at the start of your next turn and [gold]Bless[/gold] {Cards:plural:it|them}.",
 
-  "THEVALKYRIE-CLOSE_QUARTERS_COMBAT.title": "Close and Personal",
-  "THEVALKYRIE-CLOSE_QUARTERS_COMBAT.description": "Whenever you [gold]Overexert[/gold], double the amount received.\nYou deal {CloseQuartersCombatPower:diff()}% more damage from your Attacks.",
+  "THEVALKYRIE-CLOSE_AND_PERSONAL.title": "Close and Personal",
+  "THEVALKYRIE-CLOSE_AND_PERSONAL.description": "Whenever you [gold]Overexert[/gold], double the amount received.\nYou deal {CloseAndPersonalPower:diff()}% more damage from your Attacks.",
 
   "THEVALKYRIE-SHINING_STAR.title": "Shining Star",
   "THEVALKYRIE-SHINING_STAR.description": "At the start of your turn, if you took no unblocked damage last turn, gain {ShiningStarPower:diff()} [gold]Vigor[/gold].",
 
-  "THEVALKYRIE-HOPE_IN_DESPAIR.title": "Find Hope in Despair",
-  "THEVALKYRIE-HOPE_IN_DESPAIR.description": "If you have {OverexertionThreshold:diff()} or more [gold]Overexertion[/gold],\nyour next card is played an extra time.",
+  "THEVALKYRIE-FIND_HOPE_IN_DESPAIR.title": "Find Hope in Despair",
+  "THEVALKYRIE-FIND_HOPE_IN_DESPAIR.description": "If you have {OverexertionThreshold:diff()} or more [gold]Overexertion[/gold],\nyour next card is played an extra time.",
 
   "THEVALKYRIE-PRESS_YOUR_ADVANTAGE.title": "Press Your Advantage",
   "THEVALKYRIE-PRESS_YOUR_ADVANTAGE.description": "Apply {WeakPower:diff()} [gold]Weak[/gold].\nGain {DisplayBlockPerCard:diff()} [gold]Block[/gold] for each other card in your [gold]Hand[/gold]{IfUpgraded:show: +3|}.{InCombat:\\n(Gain {CalculatedBlock:diff()} [gold]Block[/gold])|}",
@@ -199,8 +199,8 @@
   "THEVALKYRIE-SONG_OF_DIVINITY.title": "Song of Divinity",
   "THEVALKYRIE-SONG_OF_DIVINITY.description": "Add {Quantity:diff()} [purple]Refrain {Replay:diff()}[/purple] [gold]Smites[/gold] into your [gold]Hand[/gold].",
 
-  "THEVALKYRIE-CACOPHONY.title": "All-Out Scream",
-  "THEVALKYRIE-CACOPHONY.description": "Deal damage equal to your [gold]Overexertion[/gold] to ALL enemies, then remove all your [gold]Overexertion[/gold].{InCombat:\\n(Deals {CalculatedDamage:diff()} damage)|}",
+  "THEVALKYRIE-ALL_OUT_SCREAM.title": "All-Out Scream",
+  "THEVALKYRIE-ALL_OUT_SCREAM.description": "Deal damage equal to your [gold]Overexertion[/gold] to ALL enemies, then remove all your [gold]Overexertion[/gold].{InCombat:\\n(Deals {CalculatedDamage:diff()} damage)|}",
 
   "THEVALKYRIE-HAEMORRHAGE.title": "Haemorrhage",
   "THEVALKYRIE-HAEMORRHAGE.description": "Apply {BleedPower:diff()} [gold]Gash[/gold] to ALL enemies.",
@@ -223,8 +223,8 @@
   "THEVALKYRIE-ZEAL.title": "Zeal",
   "THEVALKYRIE-ZEAL.description": "Gain {Energy:energyIcons()}.\\nDraw {Cards:diff()} {Cards:plural:card|cards}, [gold]Upgrade[/gold] and [gold]Bless[/gold] {Cards:plural:it|them}.",
 
-  "THEVALKYRIE-STRENGTH_IN_HARDSHIP.title": "Strength From Hardship",
-  "THEVALKYRIE-STRENGTH_IN_HARDSHIP.description": "Whenever you [gold]Overexert[/gold], gain {StrengthInHardshipPower:diff()} [gold]Armor[/gold] for one turn.",
+  "THEVALKYRIE-STRENGTH_FROM_HARDSHIP.title": "Strength From Hardship",
+  "THEVALKYRIE-STRENGTH_FROM_HARDSHIP.description": "Whenever you [gold]Overexert[/gold], gain {StrengthInHardshipPower:diff()} [gold]Armor[/gold] for one turn.",
 
   "THEVALKYRIE-PLUMED_WISH.title": "Plumed Wish",
   "THEVALKYRIE-PLUMED_WISH.description": "Put a card from your [gold]Draw Pile[/gold] or your [gold]Discard Pile[/gold] into your [gold]Hand[/gold].\n[gold]Overexert[/gold] {OverexertionPower:diff()}.",
@@ -240,8 +240,8 @@
   "THEVALKYRIE-SANCTIFY.description": "Choose a non-Power card in your [gold]Draw Pile[/gold] to [gold]Bless[/gold] with [purple]Refrain {Bless:diff()}[/purple].",
   "THEVALKYRIE-SANCTIFY.selectionScreenPrompt": "Choose a non-Power card to [gold]Bless[/gold] with [purple]Refrain {Bless:diff()}[/purple].",
 
-  "THEVALKYRIE-TERRITORIAL_INSTINCTS.title": "Abnormal Instincts",
-  "THEVALKYRIE-TERRITORIAL_INSTINCTS.description": "At the start of your turn, [gold]Transform[/gold] a non-Byrd card in your [gold]Hand[/gold] into a random {IfUpgraded:show:[gold]Byrd Card[/gold]+|[gold]Byrd Card[/gold]}, it keeps any [purple]Enchantment[/purple], and gain 1 [gold]Byrd Strength[/gold].",
+  "THEVALKYRIE-ABNORMAL_INSTINCTS.title": "Abnormal Instincts",
+  "THEVALKYRIE-ABNORMAL_INSTINCTS.description": "At the start of your turn, [gold]Transform[/gold] a non-Byrd card in your [gold]Hand[/gold] into a random {IfUpgraded:show:[gold]Byrd Card[/gold]+|[gold]Byrd Card[/gold]}, it keeps any [purple]Enchantment[/purple], and gain 1 [gold]Byrd Strength[/gold].",
 
   "THEVALKYRIE-MUSICAL_BRIDGE.title": "Musical Bridge",
   "THEVALKYRIE-MUSICAL_BRIDGE.description": "[gold]Bless[/gold] {IfUpgraded:show:X+1|X} random cards in your [gold]Hand[/gold] with [purple]Refrain 1[/purple].",
@@ -255,8 +255,8 @@
   "THEVALKYRIE-TRUE_HEROISM.title": "True Heroism",
   "THEVALKYRIE-TRUE_HEROISM.description": "Deal {Damage:diff()} damage to ALL enemies.\nGain {ArmorPower:diff()} [gold]Armor[/gold] this turn.\n[gold]Overexert[/gold] {OverexertionPower:diff()}.",
 
-  "THEVALKYRIE-WEIGHT_OF_RESPONSIBILITY.title": "Awakened Slash",
-  "THEVALKYRIE-WEIGHT_OF_RESPONSIBILITY.description": "Deal {CalculatedDamage:diff()} damage.\nDeals {DisplayExtraDamage:diff()} additional damage for ALL your [purple]Enchanted[/purple] cards.",
+  "THEVALKYRIE-AWAKENED_SLASH.title": "Awakened Slash",
+  "THEVALKYRIE-AWAKENED_SLASH.description": "Deal {CalculatedDamage:diff()} damage.\nDeals {DisplayExtraDamage:diff()} additional damage for ALL your [purple]Enchanted[/purple] cards.",
   
   "THEVALKYRIE-BREAK_THE_SOUND_BARRIER.title": "Break the Sound Barrier",
   "THEVALKYRIE-BREAK_THE_SOUND_BARRIER.description": "Deal {Damage:diff()} damage {HitCount:diff()} times.",
@@ -285,8 +285,8 @@
   "THEVALKYRIE-HALLOWED_AURA.title": "Hallowed Aura",
   "THEVALKYRIE-HALLOWED_AURA.description": "ALL Players gain {ArmorPower:diff()} [gold]Armor[/gold].",
 
-  "THEVALKYRIE-JOIN_THE_CHOIR.title": "Inspire the Choir",
-  "THEVALKYRIE-JOIN_THE_CHOIR.description": "[gold]Bless[/gold] one random card in each of your allies' [gold]Hands[/gold] with [purple]Refrain 1[/purple].\nThis card costs 1 more {energyPrefix:energyIcons(1)} for each time it was played this combat.",
+  "THEVALKYRIE-INSPIRE_THE_CHOIR.title": "Inspire the Choir",
+  "THEVALKYRIE-INSPIRE_THE_CHOIR.description": "[gold]Bless[/gold] one random card in each of your allies' [gold]Hands[/gold] with [purple]Refrain 1[/purple].\nThis card costs 1 more {energyPrefix:energyIcons(1)} for each time it was played this combat.",
 
   "THEVALKYRIE-ROUSING_SOLO.title": "Rousing Solo",
   "THEVALKYRIE-ROUSING_SOLO.description": "All your allies draw {Cards:diff()} {Cards:plural:card|cards} and gain {Energy:energyIcons()}.\nYou [gold]Overexert[/gold] {OverexertionPower:diff()}.",

@@ -8,11 +8,11 @@ using TheValkyrie.TheValkyrieCode.Powers;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Rare;
 
-public class TerritorialInstincts : TheValkyrieCard
+public class AbnormalInstincts : TheValkyrieCard
 {
-    public TerritorialInstincts() : base(3, CardType.Power, CardRarity.Rare, TargetType.Self)
+    public AbnormalInstincts() : base(3, CardType.Power, CardRarity.Rare, TargetType.Self)
     {
-        WithVar("TerritorialPurposePower", 1); // WithVar instead of WithPower because we don't need a tooltip on the card, the card text says it all
+        WithVar("AbnormalInstinctsPower", 1); // WithVar instead of WithPower because we don't need a tooltip on the card, the card text says it all
         WithUpgradingCardTip<Peck>();
         WithUpgradingCardTip<ByrdSwoop>();
         WithUpgradingCardTip<GodByrdBlurredPreview>();
@@ -21,7 +21,7 @@ public class TerritorialInstincts : TheValkyrieCard
     
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
-        PowerModel? power = await PowerCmd.Apply<TerritorialPurposePower>(choiceContext, Owner.Creature, DynamicVars["TerritorialPurposePower"].IntValue, Owner.Creature, this);
+        PowerModel? power = await PowerCmd.Apply<AbnormalInstinctsPower>(choiceContext, Owner.Creature, DynamicVars["AbnormalInstinctsPower"].IntValue, Owner.Creature, this);
         if (IsUpgraded && power != null)
             power.DynamicVars["PlayedUpgraded"].BaseValue++;
     }

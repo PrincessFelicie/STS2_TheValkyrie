@@ -5,9 +5,9 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Rare;
 
-public class WeightOfResponsibility : TheValkyrieCard
+public class AwakenedSlash : TheValkyrieCard
 {
-    public WeightOfResponsibility() : base(1, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
+    public AwakenedSlash() : base(1, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy)
     {
         WithVar("DisplayExtraDamage", 2, 1);
         WithCalculatedDamage(9, 2, 

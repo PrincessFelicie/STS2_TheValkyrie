@@ -17,7 +17,7 @@ public class Valkyrie4KillElites : EpochModel
     [
         ModelDb.Card<JumpAhead>(),
         ModelDb.Card<LoseYourself>(),
-        ModelDb.Card<TerritorialInstincts>()
+        ModelDb.Card<AbnormalInstincts>()
     ];
 
     public override string UnlockText => CreateCardUnlockText(Cards);

@@ -33,7 +33,7 @@ public class DancingPlaguePower : TheValkyriePower
             {
                 Creature? target = Owner.Player?.RunState.Rng.CombatTargets.NextItem(CombatState.HittableEnemies);
                 if (target == null) return;
-                await PowerCmd.Apply<OverexertionPower>(choiceContext, target, amount, null, null); //need to declare this application has no applier so CloseQuartersCombatPower doesn't double it again
+                await PowerCmd.Apply<OverexertionPower>(choiceContext, target, amount, null, null); //need to declare this application has no applier so CloseAndPersonalPower doesn't double it again
             }
         }
     }

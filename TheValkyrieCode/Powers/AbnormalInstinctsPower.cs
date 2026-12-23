@@ -12,7 +12,7 @@ using TheValkyrie.TheValkyrieCode.Cards.Token;
 
 namespace TheValkyrie.TheValkyrieCode.Powers;
 
-public sealed class TerritorialPurposePower : TheValkyriePower
+public sealed class AbnormalInstinctsPower : TheValkyriePower
 {
     private class Data
     {

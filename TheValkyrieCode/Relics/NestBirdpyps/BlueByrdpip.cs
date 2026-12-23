@@ -53,7 +53,7 @@ public class BlueByrdpip : TheValkyrieRelic
     
     protected override IEnumerable<IHoverTip> ExtraHoverTips
     {
-        get => HoverTipFactory.FromCardWithCardHoverTips<TerritorialInstincts>();
+        get => HoverTipFactory.FromCardWithCardHoverTips<AbnormalInstincts>();
     }
 
     public override async Task AfterObtained()
@@ -71,7 +71,7 @@ public class BlueByrdpip : TheValkyrieRelic
         if (player != Owner || combatState.RoundNumber > 1)
             return;
         Flash();
-        CardModel card = combatState.CreateCard<TerritorialInstincts>(Owner);
+        CardModel card = combatState.CreateCard<AbnormalInstincts>(Owner);
         CardCmd.Upgrade(card);
         await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, Owner);
     }
@@ -82,7 +82,7 @@ public class BlueByrdpip : TheValkyrieRelic
         out Decimal modifiedCost)
     {
         modifiedCost = originalCost;
-        if (card.Owner.Creature != Owner.Creature || card is not TerritorialInstincts)
+        if (card.Owner.Creature != Owner.Creature || card is not AbnormalInstincts)
             return false;
         modifiedCost = originalCost - 1;
         return true;

@@ -31,6 +31,7 @@ public class BloodiedTithe : TheValkyrieRelic
     
     public override Task AfterModifyingPowerAmountGiven(PowerModel power)
     {
+        // ReSharper disable once ConditionIsAlwaysTrueOrFalseAccordingToNullableAPIContract
         if (power.Owner != null) //this check necessary because, despite being *supposedly* non-nullable, Owner can still be null if artifact blocked the application of the power
             Flash([power.Owner]);
         return Task.CompletedTask;

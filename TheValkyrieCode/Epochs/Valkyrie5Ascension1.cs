@@ -17,7 +17,7 @@ public class Valkyrie5Ascension1 : EpochModel
     public static List<CardModel> Cards =>
     [
         ModelDb.Card<DeepBreath>(),
-        ModelDb.Card<HopeInDespair>(),
+        ModelDb.Card<FindHopeInDespair>(),
         ModelDb.Card<WrittenInBlood>()
     ];
     

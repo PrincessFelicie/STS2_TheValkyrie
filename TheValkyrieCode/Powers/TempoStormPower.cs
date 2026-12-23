@@ -1,6 +1,7 @@
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
@@ -10,7 +11,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace TheValkyrie.TheValkyrieCode.Powers;
 
-public sealed class EbbAndFlowPower : TheValkyriePower
+public sealed class TempoStormPower : TheValkyriePower
 {
     private class Data
     {
@@ -26,7 +27,10 @@ public sealed class EbbAndFlowPower : TheValkyriePower
         return new Data();
     }
     
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<OverexertionPower>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [
+        HoverTipFactory.FromPower<OverexertionPower>(),
+        HoverTipFactory.FromKeyword(CustomEnum.Bless)
+    ];
     
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
@@ -41,10 +45,11 @@ public sealed class EbbAndFlowPower : TheValkyriePower
         if (power is not OverexertionPower) return;
         await CheckForActivation();
     }
-    
-    public override async Task AfterSideTurnStart(CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)
+
+    //we use afterenergyreset because it allows us to reset the power before church hymn fires, which uses BeforeHandDraw.
+    public override async Task AfterEnergyReset(Player player)
     {
-        if (!participants.Contains(Owner) || DynamicVars["IsActive"].BaseValue == 1) //at the start of our turn, reset the power...
+        if (player != Owner.Player || DynamicVars["IsActive"].BaseValue == 1) //at the start of our turn, reset the power...
             return;
         DynamicVars["IsActive"].BaseValue = 1;
         Flash();
@@ -56,7 +61,7 @@ public sealed class EbbAndFlowPower : TheValkyriePower
         {
             Flash();
             DynamicVars["IsActive"].BaseValue = 0;
-            await PowerCmd.Apply<DrawCardsNextTurnPower>(new ThrowingPlayerChoiceContext(), Owner, Amount, Owner, null);
+            await PowerCmd.Apply<DrawCardsAndBlessNextTurnPower>(new ThrowingPlayerChoiceContext(), Owner, Amount, Owner, null);
         }
     }
 }

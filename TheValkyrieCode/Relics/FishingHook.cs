@@ -26,7 +26,7 @@ public class FishingHook : TheValkyrieRelic
 
     public override async Task AfterObtained()
     {
-        CardSelectorPrefs prefs = new CardSelectorPrefs(CardSelectorPrefs.EnchantSelectionPrompt, 0, DynamicVars.Cards.IntValue)
+        CardSelectorPrefs prefs = new (CardSelectorPrefs.EnchantSelectionPrompt, 0, DynamicVars.Cards.IntValue)
         {
             Cancelable = false,
             RequireManualConfirmation = true

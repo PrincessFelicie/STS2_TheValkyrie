@@ -18,7 +18,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace TheValkyrie.TheValkyrieCode.Powers;
 
-public sealed class CloseQuartersCombatPower : TheValkyriePower, IHasSecondAmount
+public sealed class CloseAndPersonalPower : TheValkyriePower, IHasSecondAmount
 {
     public float InitialPositionFirstPlayerX;
     private float _offsetDistanceFromFirstPlayerX;
@@ -52,13 +52,13 @@ public sealed class CloseQuartersCombatPower : TheValkyriePower, IHasSecondAmoun
         if (firstPositionPlayerCreature == null || firstPositionPlayerCreatureNode == null ||
             ownerPlayerCreatureNode == null) return;
 
-        if (firstPositionPlayerCreature == Owner || !firstPositionPlayerCreature.HasPower<CloseQuartersCombatPower>()) //if the current person is the one obtaining it OR they do not have it...
+        if (firstPositionPlayerCreature == Owner || !firstPositionPlayerCreature.HasPower<CloseAndPersonalPower>()) //if the current person is the one obtaining it OR they do not have it...
         {
             InitialPositionFirstPlayerX = firstPositionPlayerCreatureNode.GlobalPosition.X; //Their position hasn't changed: save it
         }
         else //otherwise, they already had it from before...
         {
-            InitialPositionFirstPlayerX = firstPositionPlayerCreature.GetPower<CloseQuartersCombatPower>()!.InitialPositionFirstPlayerX; //their position has changed since: grab the one they'd saved at the time
+            InitialPositionFirstPlayerX = firstPositionPlayerCreature.GetPower<CloseAndPersonalPower>()!.InitialPositionFirstPlayerX; //their position has changed since: grab the one they'd saved at the time
         }
         
         _offsetDistanceFromFirstPlayerX = InitialPositionFirstPlayerX - ownerPlayerCreatureNode.GlobalPosition.X;

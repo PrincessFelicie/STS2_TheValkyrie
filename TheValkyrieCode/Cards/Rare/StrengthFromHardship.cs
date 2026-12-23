@@ -5,9 +5,9 @@ using TheValkyrie.TheValkyrieCode.Powers;
 
 namespace TheValkyrie.TheValkyrieCode.Cards.Rare;
 
-public class StrengthInHardship : TheValkyrieCard
+public class StrengthFromHardship : TheValkyrieCard
 {
-    public StrengthInHardship() : base(2, CardType.Power, CardRarity.Rare, TargetType.Self)
+    public StrengthFromHardship() : base(2, CardType.Power, CardRarity.Rare, TargetType.Self)
     {
         WithVar("StrengthInHardshipPower", 1); //no tooltip needed
         WithKeyword(CardKeyword.Ethereal, UpgradeType.Remove);
